@@ -24,3 +24,4 @@ Upload a food image to receive:
 ```bash
 pip install -r requirements.txt
 
+# ai-calorie-advisor
